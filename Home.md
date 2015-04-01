@@ -2,19 +2,20 @@ Welcome to the Collaboration-Graph-IGL wiki!
 
 * Introduction  
 
-* Data  
+### Data  
 
-* Methods  
+### Methods  
 
 Spectral  
 Modularity  
 Others (e.g. k-means)  
-* Results
 
-* Comparisons  
+### Results
 
-* Analysis  
+### Comparisons  
 
-* Application  
+### Analysis  
 
-* Future Work
+### Application  
+
+### Future Work
